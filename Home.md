@@ -4,9 +4,15 @@ This wiki is meant to explain how the system works so you can easier create cont
 
 # Components
 [[Core]]
+
 [[Websend]]
+
 [[Wordpress]]
+
 [[PHP Plugins]]
+
 [[Minecraft Plugins]]
+
 [[Server Commands]]
+
 [[Assets]]
