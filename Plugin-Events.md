@@ -7,6 +7,7 @@ Currently, all events must be registered in plugin.php/umc_plugin_eventhandler f
 # Triggering an event
 You can trigger any event by simply calling 
 
-`$my_event_arguments = array(1,2,3);
-
-$ret = umc_plugin_eventhandler('my_event_name', $my_event_arguments );`
+`
+$my_event_arguments = array(1,2,3);
+$ret = umc_plugin_eventhandler('my_event_name', $my_event_arguments );
+`
