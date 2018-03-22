@@ -9,5 +9,6 @@ You can trigger any event by simply calling
 
 `
 $my_event_arguments = array(1,2,3);
+
 $ret = umc_plugin_eventhandler('my_event_name', $my_event_arguments );
 `
